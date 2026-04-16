@@ -14,7 +14,7 @@ The problem it solves: Manual tracking of finances can be error-prone and time-c
 2. Clone or download this repository to your local machine.
 3. Navigate to the project directory.
 4. (Optional) Create a virtual environment: `python -m venv venv` and activate it.
-5. No additional dependencies are required for the core functionality. For testing, install pytest: `pip install pytest`
+5. Install dependencies: `pip install -r requirements.txt`
 
 ## Usage
 
